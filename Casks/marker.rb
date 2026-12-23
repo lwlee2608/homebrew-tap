@@ -21,4 +21,8 @@ cask "marker" do
     esac
     exec /usr/bin/open -a "$app" "$@"
   SH
+
+  preflight_steps do
+    run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "{{staged_path}}/marker.app"]
+  end
 end
