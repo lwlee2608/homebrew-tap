@@ -1,8 +1,6 @@
 name: Update Marker
 
 on:
-  schedule:
-    - cron: '23 * * * *'
   workflow_dispatch:
 
 permissions:

@@ -18,5 +18,6 @@ brew install --cask lwlee2608/tap/tokentop
 
 [Update Marker](https://github.com/lwlee2608/homebrew-tap/actions/workflows/update-marker.yml)
 and [Update Tokentop](https://github.com/lwlee2608/homebrew-tap/actions/workflows/update-tokentop.yml)
-check for new stable releases each hour. Use **Run workflow** for an immediate check.
-Both workflows use the tap’s own `GITHUB_TOKEN`. No personal token is required.
+check the latest stable release when the project’s release workflow succeeds.
+Use **Run workflow** to retry a check. The GitHub App triggers the check.
+Only the tap’s own `GITHUB_TOKEN` writes the cask.
