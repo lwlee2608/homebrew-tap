@@ -1,9 +1,9 @@
 cask "marker" do
   arch arm: "aarch64", intel: "x64"
 
-  version "1.2.1"
-  sha256 arm:   "d3a1e7217e1a74ce885e8bc31e6acb02aec945baed198008a14d15c027a6ab35",
-         intel: "37cd08fbde96c7108543ae730d371d02e297ad8adc8abddaf023d912ee8e592b"
+  version "1.2.2"
+  sha256 arm:   "2cf357582bcbd9d915e111c7e347dbc0922a58e58dab20c740faffcfec9bd5ab",
+         intel: "b572381d83896a7974bf38cdc26185718cef5416ffb7f77a7bfcdcd2353a1c1e"
 
   url "https://github.com/lwlee2608/marker/releases/download/v#{version}/marker_#{version}_#{arch}.dmg"
   name "Marker"
